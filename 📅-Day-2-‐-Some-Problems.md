@@ -20,3 +20,4 @@ The goal for today was to begin working on the wiring system for our bot — bot
 * Continue improving code to read sensor data and control outputs
 * Plan for securing components on the chassis and ensuring stability during motion
 
+![WhatsApp Image 2025-06-15 at 17 32 06_7a97b50f](https://github.com/user-attachments/assets/32f1e522-3921-463f-9fed-730f65c0dd3e)
