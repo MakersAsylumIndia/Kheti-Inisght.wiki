@@ -16,3 +16,4 @@ Our goal for the day was to get to know each other and kick off our project. We 
 * Design the wiring layout before starting to physically wire and power the system, to prevent component damage
 * Begin prototyping the full system
 
+![WhatsApp Image 2025-06-15 at 17 28 00_4863bf8f](https://github.com/user-attachments/assets/c9f80469-2cac-4d81-87de-26155eff534c)
