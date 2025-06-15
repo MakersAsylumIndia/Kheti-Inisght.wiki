@@ -17,3 +17,4 @@ Our goal for the day was to get to know each other and kick off our project. We 
 * Begin prototyping the full system
 
 ![WhatsApp Image 2025-06-15 at 17 28 00_4863bf8f](https://github.com/user-attachments/assets/c9f80469-2cac-4d81-87de-26155eff534c)
+![WhatsApp Image 2025-06-15 at 17 27 56_6d82083a](https://github.com/user-attachments/assets/6ba24985-273c-4713-9a6d-3deacf31cab1)
