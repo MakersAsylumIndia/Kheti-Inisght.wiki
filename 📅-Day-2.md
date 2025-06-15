@@ -8,13 +8,13 @@ The goal for today was to begin working on the wiring system for our bot — bot
 * Finalized the wiring layout and began connecting sensors and modules to the microcontroller
 * Continued parallel development of the code for sensor integration
 
-🔍 Observations
+# 🔍 Observations
 * Digital tools can be limiting without custom components; flexibility is essential
 * Drawing the wiring manually helped us visualize better and proceed without delay
 * Careful planning reduced the risk of errors during actual wiring
 * Organizing wires from the start is crucial for a clean, functional setup
 
-🔜 Next Steps
+# 🔜 Next Steps
 * Complete physical wiring of all components based on the finalized paper diagram
 * Test each module independently to ensure safe power delivery and data accuracy
 * Continue improving code to read sensor data and control outputs
