@@ -1,4 +1,4 @@
-# Day 1
+# 📅Day 1 - Introductions and Starting 
 # 🎯 Objective
 Our goal for the day was to get to know each other and kick off our project. We began by cross-referencing the Bill of Materials (BOM) with the components we received. After verifying the functionality of our sensors, we assembled the base chassis and initiated the wiring process.
 
