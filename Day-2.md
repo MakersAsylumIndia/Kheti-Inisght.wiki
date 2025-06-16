@@ -1,3 +1,4 @@
+# 📅 Day 2 - Working on Wiring and Racing Some Problems.
 # 🎯 Objective
 The goal for today was to begin working on the wiring system for our bot — both in terms of planning and execution. We aimed to design a clear, safe, and functional wiring layout before proceeding with physical connections.
 
