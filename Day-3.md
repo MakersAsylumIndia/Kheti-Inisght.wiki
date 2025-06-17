@@ -22,4 +22,5 @@ Today's focus was on finalizing the robot’s external form and testing the chas
 * Create a digital version of the prototype using CAD or LightBurn
 * Laser cut wooden pieces for a durable first iteration
 * Assemble the wooden version of the chassis based on the refined design
-
+![WhatsApp Image 2025-06-16 at 18 10 18_89d251e8](https://github.com/user-attachments/assets/279f4b0c-bd60-4dba-986e-bcf8d61b21a0)
+![WhatsApp Image 2025-06-16 at 18 10 09_5e56afad](https://github.com/user-attachments/assets/7c10057b-ac4a-45f1-a237-c8ef7201ee1c)
