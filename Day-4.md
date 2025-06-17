@@ -26,3 +26,6 @@ Today's focus was on making all the connections and coding for the robot. We com
 * laser print the structure
 * replace ESP32
 * get more batteries
+![WhatsApp Image 2025-06-17 at 16 40 47 (1)](https://github.com/user-attachments/assets/ea7b58f1-7933-4059-85d0-a0954abeae62)
+![WhatsApp Image 2025-06-17 at 16 40 47](https://github.com/user-attachments/assets/85c4d1f1-f2f3-4bea-8281-1304b468385c)
+![WhatsApp Image 2025-06-17 at 16 40 36](https://github.com/user-attachments/assets/605390f1-75c1-481a-bd88-3281b13c4aa5)
