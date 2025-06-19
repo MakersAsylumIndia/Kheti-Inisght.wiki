@@ -1,24 +1,23 @@
 # Day 5 - Building the robot
 ### 
 Today's focus was on creating 3D model of the parts of the structure to laser print them. We also made progress on building the robot by implementing the sensors into our project
-# 
-🎯 Objective
+ 
+# 🎯 Objective
 ### 
 * laser print the structure of the robot
 * fix the code for the actuator
 * implement the sensors into our project (code and wiring)
-# 
-🛠️ What we did
+# 🛠️ What we did
 ### 
 * make the parts of the robot to laser print
 * fix the actuator code
 * implement sensors into our project
-# 
-🔍 Observations
+ 
+# 🔍 Observations
 ### 
 * actuator required a lot of power which the battery could not provide
-# 
-🔜 Next steps
+
+# 🔜 Next steps
 ### 
 * testing the robot
 * make it aesthetic
